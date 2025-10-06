@@ -1,0 +1,15 @@
+function display(val){
+    document.getElementById("a").value += val ;
+}
+
+function solve(){
+    let x = document.getElementById("a").value ;
+    let y = eval(x)
+
+    document.getElementById("a").value = y
+}
+
+function sc(){
+    document.getElementById("a").value = "" ;
+
+}
